@@ -1,0 +1,3 @@
+﻿Задание
+Обучить UNet сегментировать сгенерированные кружочки.
+Код для генерации тут: https://colab.research.google.com/drive/1Fum-Udmayf60qfJAl4N5z8hgUH6_uoTc
